@@ -1,2 +1,2 @@
 # mc-page-work
- Free Minecraft Wevsite
+ Free Minecraft Website
